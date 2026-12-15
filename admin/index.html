@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CMS – Dashboard</title><link rel="stylesheet" href="admin.css?v=12"></head>
+<body>
+<header><strong>CMS pribadi</strong> <small>Tahap 12</small><span><button id="pub" class="main">Terbitkan</button> <button id="sset">Link situs</button> <button id="gset">GitHub</button> <button id="bld">Bangun paket</button> <button id="exp">Ekspor draf</button> <label class="btn">Impor draf<input id="imp" type="file" accept=".json" hidden></label></span></header>
+<main id="dash">
+<aside><h2>Block</h2><ul id="blocks"></ul><button id="addB">Tambah Block</button><hr>
+<input id="q" type="search" placeholder="Cari di Block aktif" aria-label="Cari posting"><div id="labels"></div><button id="editL">Atur label Block</button></aside>
+<section><div class="bar"><h2 id="bt"></h2><span><button id="renB">Ubah nama</button> <button id="delB" class="danger">Hapus Block</button> <button id="addP" class="main">Tambah posting</button></span></div><ul id="posts"></ul></section>
+</main><section id="ed" hidden><div class="bar"><button id="eb">Kembali</button> <button id="ept" class="main">Terbitkan</button> <button id="eun" class="danger" hidden>Tarik terbit</button><span id="es" role="status">Draf tersimpan di perangkat</span></div>
+<input id="et" class="ti" aria-label="Judul posting">
+<label class="sl">Alamat halaman <input id="esl" aria-label="Alamat halaman (slug)" placeholder="otomatis saat diterbitkan" autocomplete="off"></label>
+<div class="tabs" role="tablist"><button id="tabH" role="tab">HTML View</button><button id="tabV" role="tab">Tampilan View</button><button id="tabM" role="tab">Markdown View</button></div>
+<div id="tb" hidden><button data-c="bold"><b>B</b></button><button data-c="italic"><i>I</i></button><button data-c="formatBlock" data-v="h2">Judul</button><button data-c="insertUnorderedList">Daftar</button><button data-c="createLink">Tautan</button><button type="button" id="bImg">Gambar</button></div>
+<div id="mb" hidden><button type="button" id="mbi">Sisipkan gambar</button></div><input id="fi" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+<div id="pH"><textarea id="hh" spellcheck="false" aria-label="Kode HTML"></textarea></div>
+<div id="pV"><div id="vv"></div></div>
+<div id="pM"><textarea id="mm" aria-label="Teks Markdown"></textarea></div></section>
+<dialog id="dl"><form method="dialog"><h2>Label posting</h2><div id="dlf"></div><p><button value="cancel">Batal</button> <button value="ok" class="main">Simpan label</button></p></form></dialog>
+<dialog id="db"><h2>Bangun paket terbit</h2><p>Centang posting yang masuk paket. Draft yang dicentang dianggap terbit hanya di paket ini.</p><div id="dbl"></div><p id="dbs" role="status"></p><p><button type="button" id="dbx">Tutup</button> <button type="button" id="dbg" class="main">Bangun dan unduh</button></p></dialog>
+<dialog id="dg"><form method="dialog"><h2>Pengaturan GitHub</h2>
+<label>Pemilik (username)<input id="go" autocomplete="off"></label><label>Repository<input id="gr" autocomplete="off"></label><label>Branch<input id="gb" autocomplete="off"></label><label>Token<input id="gt" type="password" autocomplete="off"></label><label class="chk"><input id="gk" type="checkbox"> Ingat token di perangkat ini (kurang aman)</label>
+<p>Secara bawaan token hanya disimpan selama tab terbuka. Jika "Ingat token" dicentang, token disimpan di browser ini sampai kamu klik Keluar, jadi pakai hanya di perangkat pribadi. Token tidak pernah masuk ke file atau ekspor mana pun.</p>
+<p><button value="cancel">Tutup</button> <button type="button" id="gx">Keluar (hapus token)</button> <button value="ok" class="main">Simpan</button></p></form></dialog>
+<dialog id="dp"><h2>Terbitkan ke GitHub</h2><div id="dpl"></div><p id="dps" role="status"></p><p><button type="button" id="dpx">Tutup</button> <button type="button" id="dpc">Periksa</button> <button type="button" id="dpg" class="main" disabled>Terbitkan sekarang</button> <button type="button" id="dpr" hidden>Muat ulang dari repository</button></p></dialog>
+<dialog id="ds"><h2>Link navigasi atas</h2><p>Empat link di samping Home. Isi alamat lengkap (https://…) atau # jika belum dipakai.</p><div id="dsf"></div><p id="dss" role="alert"></p><p><button type="button" id="dsx">Batal</button> <button type="button" id="dsg" class="main">Simpan</button></p></dialog>
+<script src="admin.js?v=12"></script></body></html>

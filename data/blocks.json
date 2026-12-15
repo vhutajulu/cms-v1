@@ -1,0 +1,18 @@
+[
+  {
+    "id": "block-1",
+    "name": "Catatan",
+    "labels": [
+      "Umum",
+      "Ide"
+    ]
+  },
+  {
+    "id": "block-2",
+    "name": "Teknologi",
+    "labels": [
+      "HTML",
+      "JavaScript"
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "post-001",
+    "blockId": "block-1",
+    "title": "Konten 1",
+    "labels": [
+      "Umum"
+    ],
+    "slug": "blok-1-konten-1",
+    "status": "published",
+    "format": "html",
+    "updatedAt": null,
+    "publishedHash": "49e2cddcd086aed7"
+  },
+  {
+    "id": "post-002",
+    "blockId": "block-2",
+    "title": "Konten 2",
+    "labels": [
+      "HTML"
+    ],
+    "slug": "blok-2-konten-2",
+    "status": "published",
+    "format": "html",
+    "updatedAt": null,
+    "publishedHash": "67070733ad7f3b60"
+  }
+]
