@@ -9,8 +9,9 @@
     "slug": "blok-1-konten-1",
     "status": "published",
     "format": "html",
-    "updatedAt": null,
-    "publishedHash": "49e2cddcd086aed7"
+    "updatedAt": "2026-12-15T16:16:27.389Z",
+    "publishedHash": "75b01c6ad89038c4",
+    "oldSlugs": []
   },
   {
     "id": "post-002",
@@ -23,6 +24,7 @@
     "status": "published",
     "format": "html",
     "updatedAt": null,
-    "publishedHash": "67070733ad7f3b60"
+    "publishedHash": "a7de1d19bae80ec4",
+    "oldSlugs": []
   }
 ]
