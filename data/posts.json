@@ -26,5 +26,17 @@
     "updatedAt": null,
     "publishedHash": "a7de1d19bae80ec4",
     "oldSlugs": []
+  },
+  {
+    "id": "post-mxq5sxd6",
+    "blockId": "block-1",
+    "title": "Menjawab Tuduhan \"Yesus Bukan Tuhan, Hanya Nabi\"",
+    "labels": [],
+    "slug": "apologate-menjawab-tuduhan-yesus-bukan-tuhan-hanya-nabi",
+    "status": "published",
+    "format": "html",
+    "updatedAt": "2026-12-16T13:22:06.499Z",
+    "publishedHash": "5eda9944b0dbc648",
+    "oldSlugs": []
   }
 ]
